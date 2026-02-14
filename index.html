@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Quieres ser mi Valentín, Mi pan?</title>
+    <!-- Confetti (local fallback to avoid CDN tracking blocks) -->
+    <script src="js/confetti.js"></script>
+    <!-- Custom Css -->
+    <link rel="stylesheet" href="Css/style.css">
+    <!-- Icon -->
+    <link rel="icon" href="imagenes/heart.gif" type="image/gif">
+</head>
+<body>
+    <div class="hearts"></div>
+    <div class="container">
+        <!-- Step 1 -->
+        <div class="step active" id="step1">
+            <img src="imagenes/AshSnow.gif" alt="Gatito lindo" class="cat-img">
+            <h1>¿Quieres ser mi Valentín? 💝</h1>
+            <div class="buttons">
+                <button type="button" class="btn btn-yes" onclick="goToStep2()">Sí</button>
+                <button type="button" class="btn btn-no" onmouseover="moveButton(this)" onclick="handleNoClick(event,this)">No</button>
+            </div>
+        </div>
+
+            <!-- Step 2 -->
+        <div class="step" id="step2">
+                <img src="imagenes/are-u-sure.gif" alt="Gatito enamorado" class="cat-img">
+                <h1>¿Estás segura de que quieres ser mi Valentín???</h1>
+                <div class="buttons">
+                <button type="button" class="btn btn-yes" onclick="goToStep3()">Sí, 100% segura</button>
+                <button type="button" class="btn btn-no" onmouseover="moveButton(this)" onclick="handleNoClick(event,this)">Déjame pensar...</button>
+            </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="step" id="step3">
+            <img src="imagenes/Hugging.gif" alt="Gatito enamorado" class="cat-img">
+            <h1>Prométeme que siempre serás mi San Valentín ❤️</h1>
+            <div class="buttons">
+                <button type="button" class="btn btn-yes" onclick="goToMiniGame()">Sí, lo prometo</button>
+            </div>
+        </div>
+
+        <!-- Mini-juego: arma la frase -->
+        <div class="step" id="step4">
+            <h2>Arma la frase</h2>
+            <p>Arrastra las letras para formar <strong>THE SECRET MESSAGE</strong></p>
+            <div class="mini-game">
+                <div class="slots" id="slots">
+                    <div class="slot-group" data-word="TE">
+                        <div class="slot"></div>
+                        <div class="slot"></div>
+                    </div>
+                    <div class="slot-sep">&nbsp;</div>
+                    <div class="slot-group" data-word="AMO">
+                        <div class="slot"></div>
+                        <div class="slot"></div>
+                        <div class="slot"></div>
+                    </div>
+                    <div class="slot-sep">&nbsp;</div>
+                    <div class="slot-group" data-word="CARIÑO">
+                        <div class="slot"></div>
+                        <div class="slot"></div>
+                        <div class="slot"></div>
+                        <div class="slot"></div>
+                        <div class="slot"></div>
+                        <div class="slot"></div>
+                    </div>
+                </div>
+                <div class="tiles" id="tiles">
+                    <div class="tile" draggable="true" data-letter="T">T</div>
+                    <div class="tile" draggable="true" data-letter="E">E</div>
+                    <div class="tile" draggable="true" data-letter="A">A</div>
+                    <div class="tile" draggable="true" data-letter="M">M</div>
+                    <div class="tile" draggable="true" data-letter="O">O</div>
+                    <div class="tile" draggable="true" data-letter="C">C</div>
+                    <div class="tile" draggable="true" data-letter="A">A</div>
+                    <div class="tile" draggable="true" data-letter="R">R</div>
+                    <div class="tile" draggable="true" data-letter="I">I</div>
+                    <div class="tile" draggable="true" data-letter="Ñ">Ñ</div>
+                    <div class="tile" draggable="true" data-letter="O">O</div>
+                </div>
+            </div>
+            <div class="mini-buttons">
+                <button class="btn" onclick="shuffleTiles()">Revolver</button>
+                <button class="btn btn-yes" onclick="checkMiniGame()">Comprobar</button>
+            </div>
+        </div>
+
+        <div class="final-message">
+            <img src="imagenes/kisses.gif" alt="Besos" class="cat-img">
+            <p>¡Vamoooo, hiciste que este San Valentín sea muy especial para mí, te amo! 🥰</p>
+            <p style="margin-top: 15px">Te amo, sabes que siempre estoy para ti</p>
+        </div>
+
+        <a class="facebook-btn" href="#" target="_blank">Inicio</a>
+
+        
+
+    </div>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>
+
